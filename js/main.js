@@ -6,6 +6,12 @@ window.addEventListener("load", () => {
   let footerY = footer.offsetTop;
   const gotop = document.querySelector(".gotop");
   // console.log(footerY);
+  gotop.addEventListener("click", function(){
+    window.scrollTo({
+      top:0,
+      behavior:"smooth"
+    })
+  })
   console.log(typeof Waypoint);
   //  전체 높이에 95% 위치할때
   let waypoin_footer = new Waypoint({
